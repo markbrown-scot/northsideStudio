@@ -1,0 +1,624 @@
+* {
+    box-sizing: border-box;;
+}
+:root{
+    --brand-identity-bg:(green, #f5f5ff); 
+    --digital-design-bg: rgb(0 191 166);
+    --content-direction-bg:(0deg, #43e97b 0%, #38f9d7 100%);
+}
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    color: #17152b;
+    background-color: #ffffff;
+    font-family: "segoe ui", Arial, Helvetica,  sans-serif;
+    line-height: 1.6;
+}
+
+main {
+    flex: 1;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main {
+    flex: 1;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+button, input, textarea, select {
+    font: inherit;
+}
+
+a {
+    color: #4c3cff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+body.menu-is-open {
+    overflow: hidden;
+}   
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e7e3ff;
+    box-shadow: 0 4px 18px rgba(45, 36, 120, 0.1);
+}
+
+.header-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    height: 72px;
+}
+
+.site-name {
+    color: #17152b;
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: -0.5px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.site-name span {
+    color: #d83f58;
+}
+
+.site-name:hover
+.site-name:focus-visible {
+    color: #4c3cff;
+}
+
+.menu-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 13px;
+    color:#ffffff;
+    background-color: #4c3cff;
+    border: 0;
+    border-radius: 7px;
+    font-weight: bold;
+    box-shadow: 0 6px 14px rgba(76, 60, 255, 0.22);
+    cursor: pointer;
+}
+
+.menu-button i {
+    width: 18PX;
+    font-size: 18px;
+    text-align: center;
+}
+.menu-button:hover {
+    background-color: #3828d6;
+}
+.main-navigation {
+   display: none;
+   position: fixed;
+   top: 72px;
+    left: 0;
+    padding: 45px 5%;
+    background: linear-gradient(
+        155deg,
+        #4c3cff 0%,
+        #6d4cff 48%,
+        #17152b 100%
+    );
+    overflow-y: auto;
+}
+.main-navigation.menu-open {
+    display: block;
+}
+/* Navigation menu styles mobile */
+.nav-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+}
+
+.nav-list a {
+    display: block;
+    padding: 14px 16px;
+    color: #ffffff;
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.nav-list a:hover,
+.nav-list a:focus-visible {
+    color:#ffffff;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-list a[aria-current="page"] {
+    color: #ffd166;
+}
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 32px auto 0;
+    padding: 0;
+    max-width: 700px;
+    list-style: none;
+}
+
+
+.social-links a {
+    display:grid;
+    width: 46px;
+    height: 46px;
+    color:#17152b;
+    background-color: #ff1d66;
+    border-radius: 50%;
+    place-items: center;
+    text-decoration: none;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+    color: #ffffff;
+    background-color: #d83f58;
+}
+/* self coding styles begin */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: self-start;
+    background-image: url("https://edube.org/uploads/media/default/0001/03/sunflowers_sunset_full.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 25px 40px;
+    color: #f5f5ff;
+    
+}
+.hero h2 {
+    display: inline-block;
+    margin: 10px 25px;
+}
+.hero p{
+    display: inline-block;
+    margin-left: 25px;
+}
+.call-to-action {
+    display: inline-block;
+    align-self: flex-end;
+    background-color: #6d4cff;
+    color: #f5f5ff;
+    border-radius: 2px 20deg;
+
+}
+.call-to-action-services {
+    display: inline-block;
+    margin-right: 25px;
+    flex: auto;
+    background-color: #6d4cff;
+    color: #f5f5ff;
+    border-radius: 2px 20deg;
+}
+button {
+    margin: 15px;
+    width: 85px;
+    height: auto;
+    align-items: end;
+    align-self:self-end;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    margin: 0;
+    background-color: #ddd8ff;
+    color: #f5f5ff;
+ 
+}
+.main-text {
+    display: flex;
+    flex-direction: column;
+    max-width: 66%;
+    margin: 10px 25px;
+    border: 1px solid #3828d6; /*for testing only */
+}
+.eyebrow {
+    font-size: 14px;
+    font-variant-caps: small-caps;
+    letter-spacing: 2px;
+}
+.service-heading {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    background-color: #ddd8ff;
+    color: #f5f5ff;
+ 
+}
+.service-heading h2{
+    text-align: center;
+}
+
+.grid-template {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 10px;
+    max-width: 100%;
+}
+.grid-layout {
+    display: grid;
+    gap: 25px;
+    background-color: #ffffff;
+
+    max-width: 90%;
+    color: #17152b;
+    /*   background: 
+        linear-gradient(green, #f5f5ff) padding-box,  /* changes the colour gradient inside the box */
+   /*     linear-gradient(#ffd166, #e7e3ff) border-box; /* changes the colour gradient of the box border */
+}
+.brand-identity{
+     border: 2px solid transparent;
+    border-radius: 20px; /*chonge the shape of box corners */
+     background: 
+        linear-gradient(green, #f5f5ff) padding-box,  /* changes the colour gradient inside the box */
+        linear-gradient(#ffd166, #e7e3ff) border-box; /* changes the colour gradient of the box border 
+
+ /*   attemted to use vairbles but dit not work i have left in the code to see where i have went wrong? *
+     background: 
+        linear-gradient (var(--brand-identity-bg)) padding-box,  /* changes the colour gradient inside the box  *
+        linear-gradient (var(--digital-design-bg)) border-box; */ 
+}
+.digital-design-bkg {
+         border: 2px solid transparent;
+        border-radius: 20px; /*chonge the shape of box corners */
+        background: 
+            linear-gradient(cyan, lightblue) padding-box,  /* changes the colour gradient inside the box */
+            linear-gradient(#66bdff, #e7e3ff) border-box; /* changes the colour gradient of the box border */
+
+    
+}
+.plan-content-bkg {
+ border: 2px solid transparent;
+        border-radius: 20px; /*chonge the shape of box corners */
+        background: 
+            linear-gradient(orange, rgb(230, 222, 173)) padding-box,  /* changes the colour gradient inside the box */
+            linear-gradient(#b4d785, #cbd0b1) border-box; /* changes the colour gradient of the box border */
+
+}       
+.grid-layout img {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 150px;
+}
+.grid-layout a {
+    text-decoration: none;
+}
+.grid-layout h2 {
+    margin: 5px;
+}
+.grid-layout h3 { 
+    margin-top: 15px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+}
+.grid-layout p  {
+    margin-left: 10px;
+}
+.grid-layout a {
+    margin-left: 10px;
+}
+.grid-layout li {
+    list-style: square;
+    list-style-position: outside;
+    color: #6d4cff;
+}
+.icons {
+    margin-left: 30px;
+    margin-top: -55px;;
+    font-size: 48px;
+    color: #6d4cff;
+}
+.service-links {
+    margin-left: 40px;
+    list-style: none;
+    
+    text-decoration: none;
+    color: #6d4cff;
+}
+.service-links a {
+    list-style: none;
+    text-decoration: none;
+    color: #d83f58;
+}
+.service-links a:hover {
+    color: #ddd8ff;
+    background-color: #17152b;
+}
+
+        
+
+/*form styling contact page */
+.contact-section {
+    background-color: #ffffff;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+/* form*/
+.form-panel {
+    background-color: #f6f4ee;
+    border: 2px solid #cdd6cf;
+    box-shadow: 0 12px 28px rgb(23 43 38 / 8%);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: 700;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px;
+    background-color: #ffffff;
+    color: #26342f;
+    border: 2px solid #9d978c;
+    border-radius: 6px;
+    font: inherit;
+}
+
+textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+.checkbox-group {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+}
+
+.checkbox-group input {
+    width: auto;
+    margin-top: 6px;
+}
+
+
+
+/* The sidebar groups the contact card and map into one column. */
+.contact-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.contact-details,
+.form-panel {
+    padding: 24px;
+    border-radius: 12px;
+}
+
+.contact-details {
+    background-color: #172b26;
+    color: #ffffff;
+    box-shadow: 0 12px 28px rgb(23 43 38 / 12%);
+}
+
+.contact-details h2,
+.contact-details h3 {
+    color: #ffffff;
+}
+
+.contact-details .eyebrow {
+    color: #e1bd82;
+}
+
+.contact-details address {
+    margin-block: 48px;
+    font-style: normal;
+}
+
+.contact-details address p {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.contact-details address i {
+    width: 20px;
+    margin-top: 4px;
+    color: #e1bd82;
+    text-align: center;
+}
+
+.contact-details a {
+    overflow-wrap: anywhere;
+    color: #ffffff;
+}
+
+.contact-details a:hover {
+    color: #e1bd82;
+}
+
+/* Footer styles */
+.site-footer {
+    padding: 48px;
+    color:#ffffff;
+    background-color: #17152b;
+    border-top: 6px solid #4c3cff;
+}
+
+.footer-layout { 
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+/* company footer */
+.footer-title {
+    margin-top: 0;
+    margin-bottom: 8px;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+}
+.footer-description {
+    max-width: 430px;
+    margin-top: 0;
+    margin-bottom: 0;
+    color: #dcd8f5;
+}
+/* Footer nav */
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.footer-links a{
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+.footer-links a:hover, .footer-links a:focus-visible {
+    color: #ffd166;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+/* copyrigght area */
+.footer-bottom {
+    padding-top: 18px;
+    padding-bottom: 22px;
+    margin-top: 32px;
+    color: #c9c4e5;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+.footer-bottom p {
+    margin: 0;
+}
+
+@media (min-width: 800px) {
+    .header-layout {
+        height: 82px;
+    }
+    .site-name {
+        font-size: 24px;
+    }
+    .menu-button { 
+        display: none;
+    }
+    .main-navigation {
+        position: static;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 0;
+        background-color: transparent;
+        overflow: visible;
+    }
+    .nav-list { 
+        flex-direction: row;
+        align-items: center;
+        gap: 6px;
+        max-width: none;
+    }
+    .nav-list a {
+        padding: 10px 13px;
+        color: #17152b;
+        font-size: 16px;
+        border: 0;
+        border-radius: 7px;
+    }
+    .nav-list a:hover,
+    .nav-list a:focus-visible {
+        color:#4c3cff;
+        background-color: #f5f5ff;
+    }
+    .nav-list a[aria-current="page"] {
+        color: #ffffff;
+        background-color: #4c3cff;
+        box-shadow: 0 6px 14px rgba(76, 60, 255, 0.22);
+    }
+    .social-links {
+        gap: 7px;
+        max-width: none;
+        margin: 0;
+        padding-left: 16px;
+        border-left: 1px solid #ddd8ff;
+    }
+    .social-links a {
+        width: 36px;
+        height: 36px;
+        color: #4c3cff;
+        background-color: #f5f5ff;
+    }
+    .footer-layout {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+    .footer-links {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+    /* self coding section */
+    .main-content {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    margin: 0;
+    background-color: #ddd8ff;
+    color: #f5f5ff;
+ 
+}
+    .grid-template {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-left: 15px;
+    gap: 25px;
+    padding: 10px;
+    max-width: 100%;
+}
+}

@@ -1,0 +1,70 @@
+console.log("Northline Studio Connected");
+// find the navigation elements
+const menuButton = document.querySelector(".menu-button");
+const navigation = document.querySelector(".main-navigation");
+const menuIcon = menuButton.querySelector("i");
+const navigationLinks = document.querySelectorAll(".main-navigation a");
+
+// open the mobile navigation menu when the menu button is clicked
+// Open the mobile navigation
+function openMenu() {
+    navigation.classList.add("menu-open");
+
+    document.body.classList.add("menu-is-open");
+
+    menuButton.setAttribute(
+        "aria-expanded",
+        "true"
+    );
+
+    menuIcon.classList.remove("fa-bars");
+    menuIcon.classList.add("fa-xmark");
+
+    const firstNavigationLink =
+        navigation.querySelector(".nav-list a");
+
+    firstNavigationLink.focus();
+}
+
+// close the mobile navigation menu when the menu button is clicked
+function closeMenu() {
+  navigation.classList.remove("menu-open"); //hides the navigation overlay
+
+  document.body.classList.remove("menu-is-open"); //allows scrolling of the page behind the overlay
+
+  menuButton.setAttribute("aria-expanded", "false"); //sets the aria-expanded attribute to false
+  menuIcon.classList.remove("fa-xmark");
+  menuIcon.classList.add("fa-bars"); //displays the menu icon
+}
+
+// Open or close the navigation
+function toggleMenu() {
+  const menuIsOpen = navigation.classList.contains("menu-open");
+
+  if (menuIsOpen) {
+    closeMenu();
+  } else {
+    openMenu();
+  }
+}
+
+// add event listener to the menu button
+menuButton.addEventListener("click", toggleMenu);
+
+// closes the menu when escape key is pressed
+document.addEventListener("keydown", function (event) {
+  if (event.key === "Escape" && navigation.classList.contains("menu-open")) {
+    closeMenu();
+    menuButton.focus(); //keyboard focus is set to the menu button
+  }
+});
+// closes the menu when a navigation link is clicked
+navigationLinks.forEach(function (link) {
+  link.addEventListener("click", closeMenu);
+});
+// reset menu for desktop
+window.addEventListener("resize", function () {
+  if (window.innerWidth >= 800) {
+    closeMenu();
+  }
+});
