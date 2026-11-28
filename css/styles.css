@@ -275,9 +275,7 @@ button {
 
     max-width: 90%;
     color: #17152b;
-    /*   background: 
-        linear-gradient(green, #f5f5ff) padding-box,  /* changes the colour gradient inside the box */
-   /*     linear-gradient(#ffd166, #e7e3ff) border-box; /* changes the colour gradient of the box border */
+    
 }
 .brand-identity{
      border: 2px solid transparent;
@@ -371,11 +369,20 @@ button {
     grid-template-columns: 1fr;
     gap: 32px;
 }
+iframe {
+    margin: 25px;
+    justify-content:center;  /*trying to center map not working */
+    position:relative;
+}
 /* form*/
 .form-panel {
-    background-color: #f6f4ee;
+
+         background: 
+            linear-gradient(orange, rgb(230, 222, 173)) padding-box,  /* changes the colour gradient inside the box */
+            linear-gradient(#b4d785, #cbd0b1) border-box; /* changes the colour gradient of the box border */;
     border: 2px solid #cdd6cf;
     box-shadow: 0 12px 28px rgb(23 43 38 / 8%);
+    color:#17152b
 }
 
 .form-grid {
@@ -412,18 +419,16 @@ textarea {
     resize: vertical;
 }
 
-.checkbox-group {
-    display: flex;
+.radio-btn {
+    display: block;
     flex-direction: row;
-    align-items: flex-start;
+    justify-content: space-between;
 }
 
-.checkbox-group input {
+.radio-btn input {
     width: auto;
-    margin-top: 6px;
+    margin-top: 12px 0;
 }
-
-
 
 /* The sidebar groups the contact card and map into one column. */
 .contact-sidebar {
@@ -621,4 +626,14 @@ textarea {
     padding: 10px;
     max-width: 100%;
 }
+    .contact-grid-template {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            margin-left: 15px;
+            gap: 25px;
+            padding: 10px;
+            max-width: 100%;
+
+    }
+
 }

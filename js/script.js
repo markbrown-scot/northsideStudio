@@ -4,6 +4,7 @@ const menuButton = document.querySelector(".menu-button");
 const navigation = document.querySelector(".main-navigation");
 const menuIcon = menuButton.querySelector("i");
 const navigationLinks = document.querySelectorAll(".main-navigation a");
+const customerType = document.querySelector("type-of-customer")
 
 // open the mobile navigation menu when the menu button is clicked
 // Open the mobile navigation
@@ -46,6 +47,11 @@ function toggleMenu() {
   } else {
     openMenu();
   }
+}
+function typeofcustomer() {
+  console.log("radio button check");
+  if customerType === "business":
+    business
 }
 
 // add event listener to the menu button

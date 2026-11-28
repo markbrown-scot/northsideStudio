@@ -92,16 +92,26 @@
           </ul>
         </nav>
       </div>
-    </header>
+        </header>
 
     <!-- Main page content -->
-    <main>
+    <main class="main-content">
       <!-- Page-specific content will be added here -->
-       <section class="grid-tremplate">
-          <section class="grid-layout">
+       <section class="hero">
+      <h2>Creative design services for people, place and purpose  </h2>
+      <p> 
+        Nortline Studio is a creative agency based in Glasgow Scotland. We provide branding, digital design 
+        and content services to help business and organisations communicate their messages and connect with their audience.
+      </p>
+      </section>
+  
+       <section class="contact-grid-template">
+        
+          <section class="form-panel">
+            <h2 id="get-intouch">Get in Touch</h2>
 
             <form class="enquiry-form" action="#" method="post">
-              <div class="form-grid">
+          
                 <div class="form-group">
                   <label for="first-name">First name *</label>
                   <input
@@ -123,7 +133,26 @@
                     required
                   />
                 </div>
+                <div class="form-group radio-btn">
+                  <label for="type-of-customer">Are you a:</label>
+                  <input  type="radio" 
+                    id="personal"
+                    name="type-of-customer"
+                    value="Personal">
+                    <label for="personal">Personal</label>
+                  <input type="radio"
+                    id="business"
+                    name="type-of-customer"
+                    value="business">
+                    <label for="business">Business</label>   
+                </div>
+                <div class="form-group">
+                  <label for="company-name"> Company Name</label>
+                  <input 
+                    type="text" 
+                    id="company-name">
 
+                </div>
                 <div class="form-group">
                   <label for="email">Email address *</label>
                   <input
@@ -156,13 +185,7 @@
                   ></textarea>
                 </div>
 
-                <div class="form-group form-group-full checkbox-group">
-                  <input id="updates" name="updates" type="checkbox" />
-                  <label for="updates"
-                    >Send me occasional news about future experiences.</label
-                  >
-                </div>
-
+                
                 <div class="form-group form-group-full">
                   <button class="button button-primary" type="submit">
                     Send Enquiry
@@ -171,7 +194,41 @@
               </div>
           </form>
         </section>
-      </section>        
+        <section class="grid-layout digital-design-bkg ">
+              <h2>Contact Details</h2>
+              <p>Our team is happy to discuss your requiments.</p>
+
+              <address>
+                <p>
+                  <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                  <span>Big Yin house, Main Street<br />Glasgow, G12 3BY</span>
+                </p>
+                <p>
+                  <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                  <a href="tel:+4411234567890">11234-567890</a>
+                </p>
+                <p>
+                  <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                  <a href="mailto:contact@northlinestudio.scot"
+                    >contact@northlinestudio.scot</a
+                  >
+                </p>
+              </address>
+
+              <div class="opening-times">
+                <h3>
+                  <i class="fa-regular fa-clock" aria-hidden="true"></i> Office
+                  Hours
+                </h3>
+                <p>Monday–Friday: 09:00–17:00</p>
+                <p>Saturday: 09:00–13:00</p>
+                <p>Sunday: Closed</p>
+            <div>
+              <h3>Our locaion</h3>
+             <iframe width="425" height="350" src="https://www.openstreetmap.org/export/embed?bbox=-4.228438138961793%2C55.84211784897199%2C-4.225367009639741%2C55.84331208383821&amp;layer=mapnik" style="border: 1px solid black"></iframe><br/><small><a href="https://www.openstreetmap.org/#map=19/55.842715/-4.226903">View Larger Map</a></small></section>
+      
+        </section>
+        
 
     </main>
 
