@@ -77,15 +77,26 @@ window.addEventListener("resize", function () {
 });
 
  // script that request the entry of company name if Businees is selected
-                  document.addEventListener("DOMContentLoaded"),() => {
+                  document.addEventListener("DOMContentLoaded",() => {
                     const customerRadio = document.querySelector('input [name="type-of-customer"]');
                     const typeOfCustomer = document.getElementById("type-of-custome")
 
                     customerRadio.forEach(radio =>{
                       radio.addEventListener("change", (e) => {
-                        const selectedValue = e.target.value;
+                        const selectedValue = e.target.value; // if seleceted value is business form will request company name
                         typeOfCustomer.style.display = selectedValue === "Business" ? "block" : "none;"
-                      })
-                    })
+                      });
+                    });
 
-                  }
+                  });  // this script is not working
+function clearText() {
+    document.getElementById("first-name").value = "";
+    document.getElementById("last-name").value = "";
+    document.getElementById("personal").value = "";     
+    document.getElementById("business").value = "";
+    document.getElementById("email").value = "";         
+    document.getElementById("telephone").value = "";      
+    document.getElementById("message").value = "";
+    document.getElementById("output").textContent = "";
+} // function not working 
+

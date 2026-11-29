@@ -405,13 +405,16 @@ iframe {
 input,
 select,
 textarea {
-    width: 100%;
-    padding: 13px;
-    background-color: #ffffff;
+    width: 75%;
+    padding: 15px;
+    background-color:whitesmoke;
     color: #26342f;
-    border: 2px solid #9d978c;
+    border: 2px solid #c78f27;
     border-radius: 6px;
     font: inherit;
+    font-size: 18px;
+    font-weight: 400;
+    color: #26342f;
 }
 
 textarea {
@@ -428,13 +431,6 @@ textarea {
 .radio-btn input {
     width: auto;
     margin-top: 12px 0;
-}
-
-/* The sidebar groups the contact card and map into one column. */
-.contact-sidebar {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
 }
 
 .contact-details,
@@ -459,22 +455,13 @@ textarea {
 }
 
 .contact-details address {
+    display: inline-block;
     margin-block: 48px;
     font-style: normal;
-}
-
-.contact-details address p {
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-}
-
-.contact-details address i {
-    width: 20px;
-    margin-top: 4px;
-    color: #e1bd82;
+    align-items: center;
     text-align: center;
 }
+
 
 .contact-details a {
     overflow-wrap: anywhere;

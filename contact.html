@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+  <!-- Page requires more work in relation to form validation.  JS Scrits are not working-->
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -110,7 +111,7 @@
           <section class="form-panel">
             <h2 id="get-intouch">Get in Touch</h2>
 
-            <form class="enquiry-form" action="#" method="post">
+            <form class="enquiry-form" action="#" method="post" enctype="text/plain">
           
                 <div class="form-group">
                   <label for="first-name">First name *</label>
@@ -188,9 +189,11 @@
 
                 
                 <div class="form-group form-group-full">
-                  <button class="button button-primary" type="submit">
+                  <button class="call-to-action" type="submit">
                     Send Enquiry
                   </button>
+                   <button class="call-to-action" onclick="clearText()">Clear</button>
+   
                 </div>
               </div>
           </form>
