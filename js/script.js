@@ -51,7 +51,8 @@ function toggleMenu() {
 function typeofcustomer() {
   console.log("radio button check");
   if customerType === "business":
-    business
+     if company-name ==="":
+
 }
 
 // add event listener to the menu button
@@ -74,3 +75,17 @@ window.addEventListener("resize", function () {
     closeMenu();
   }
 });
+
+ // script that request the entry of company name if Businees is selected
+                  document.addEventListener("DOMContentLoaded"),() => {
+                    const customerRadio = document.querySelector('input [name="type-of-customer"]');
+                    const typeOfCustomer = document.getElementById("type-of-custome")
+
+                    customerRadio.forEach(radio =>{
+                      radio.addEventListener("change", (e) => {
+                        const selectedValue = e.target.value;
+                        typeOfCustomer.style.display = selectedValue === "Business" ? "block" : "none;"
+                      })
+                    })
+
+                  }
